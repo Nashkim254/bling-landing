@@ -5,6 +5,7 @@ Minimal static site for:
 - `/`
 - `/privacy/`
 - `/terms/`
+- `/child-safety/`
 
 The legal text is copied from `mobile/bling/lib/ui/views/legal/legal_document_view.dart`.
 
